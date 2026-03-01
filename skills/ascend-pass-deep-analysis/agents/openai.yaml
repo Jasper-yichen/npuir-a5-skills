@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ascend Pass Deep Analysis"
+  short_description: "Deep analysis for Ascend NPU IR modules"
+  default_prompt: "请提供 repo_path、target 和分析要求；我会生成并落盘一份带 file:line 证据的深度 Markdown 报告。"
